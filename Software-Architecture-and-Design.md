@@ -6,7 +6,12 @@ This architecture includes the Presentation Tier which has been identified as th
 
 The Model-View-Controller architectural style exists within the app which is available for view by the client. The Model Layer consists of the classes present in the app which communicate with the database, the View Layer which consists of the layers displayed to the user and the Controller Layer which is responsible for taking user input from the view layer and coordinating how it will be used in the model layer.
 
-### Wits Vuvuzela App Architectural Diagram
+## Wits Vuvuzela App Architectural Diagram
 
 ![Wits Vuvuzela Architecture](https://user-images.githubusercontent.com/47749200/55683937-d43e9f00-5945-11e9-9058-f99d4d686e66.png)
+
+### Component View Of MVC Architectural Style
+The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App
+
+![MVC](https://user-images.githubusercontent.com/47749200/55716153-8fbf0c00-59f6-11e9-8120-a621b2437038.png)
 
