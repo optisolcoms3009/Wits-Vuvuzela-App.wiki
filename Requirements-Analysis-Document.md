@@ -1,61 +1,71 @@
 # Requirements Analysis Document
-The following is a list of user stories which have been elicited from the product owner and provide information as to what functionalities the application should offer.
+The following is a list of user stories which have been elicited from the product owner and provide information as to what functionalities the application should offer. It also depicts which user stories were implemented in respective sprints as well as their subtasks.
 
-## User Stories
-* As a user, I want to be able to log into the app using my credentials, in order to gain access to the features of the app.
-* As a user, I want to be able to register on the app so that I can have a profile on the app which allows me access to app features
-* As a user I would like to be able to log into the app using only my email address and password as it is easier to remember and more convenient. I would like to do this in order to gain access to the features of the application.
-* As a user I would like to view the news feed so that I can select articles I want to read.
-* As a user I would like to add a comment to share my views with other users
-* As a user, I want to be able to rate articles by liking and disliking them in order to give feedback on the article.
-* As a user, I would like to be able to search for articles in order to locate articles I want to read, share etc.
-* As a user, I want to be able to reset my password in order to regain access to my profile and app features.
-* As a user, I would like to be able to see the date an article was posted to know how recently an article was posted.
-* As a user, I want to be able to share articles to other platforms in order to be able to discuss them on other forums
-* As a user i would like to be able to select articles based on a specific topic in order to only view articles with content that related to my selected topic.
-* As a user I would like to be able to stay logged in the app in order to avoid logging in every time I use the application.
-* As a user, I want to be able to get notifications from the app so that I can be made aware of any new publications and updates.
-* As a user, I would like to be able to filter articles by author in order to only view articles written by that specific author.
-* As a user, I want to be able to flag comments so that I can report any inappropriate content.
+## User Stories and Tasks Completed In Sprint 1 
+1. As a user, I want to be able to log into the app using my credentials, in order to gain access to the features of the app.\
+**Completed Tasks:** 
+   - Create the login page User Interface (i.e design the layout)  
+   - Customise the User Interface (e.g Password should show bullets)
+   - Link the database with the Login Page  
+   - Add Email verification
+   - User Input Validation
+       
+2. As a user, I want to be able to register on the app so that I can have a profile on the app which allows me access to app features.\
+**Completed Tasks:** 
+   - Create a Register Page UI with labels,input text and buttons 
+   - Link the database with the Registration Page
+   - Validation of user input from register page
 
-## User Stories Completed In Sprint 1 
-* As a user, I want to be able to log into the app using my credentials, in order to gain access to the features of the app.
-* As a user I would like to be able to log into the app using only my email address and password as it is easier to remember and more convenient. I would like to do this in order to gain access to the features of the application. 
-* As a user, I want to be able to register on the app so that I can have a profile on the app which allows me access to app features
+3. As a user I want to be able to log into the app using only my email address and password as it is easier to remember and more convenient. I would like to do this in order to gain access to the features of the application.\
+**Completed Tasks:** 
+   - Customise login acceptance criteria
+   - Allow registrations using email and password only
 
-### Completed Sprint 1 User Story Tasks
-* Create the login page User Interface (i.e design the layout)
-* Customise the User Interface
-* Handle the back end of user Interface (Attaching logic to UI features e.g input boxes and button)
-* Create the database
-* Link the database with the Login Page
-* Create mock Home Page UI 
-* Create a register UI with labels,input text and buttons 
-* Customize the UI (e.g Password should show bullets)
-* Link the database with the Registration Page
-* Add Email verification
-* Test Github and Taiga Integration
-* Validation of user input from Login Page(e.g username)
-* Validation of user input from register page
+* General Application Setup Tasks
+   - Create the database 
+   - Create mock News Feed User Interface 
+   - Test Github and Taiga Integration
 
-## User Stories Completed In Sprint 2
-* As a user I would like to view the news feed so that I can select articles I want to read.
-* As a user I would like to add a comment to share my views with other users
-* As a user, I want to be able to rate articles by liking and disliking them in order to give feedback on the article.
 
-### Completed Sprint 2 User Story Tasks
-* Create User Interface for Newsfeed page
-* Fetch an article from the vuvuzela website 
-* Create article class 
-* Handle Back end for Newsfeed
-* Create the UI for the comment section 
-* Link the comment to the article 
-* Display the Comment under the comment section
-* Add the article to the database 
-* Get comments from the database 
-* Send Article to Firebase Database
-* Retrieve Article From Firebase Database
-* Create a button for like/dislike
-* Update the database after like/dislike button has been clicked
-* Get article ratings from the database
-* Customize the like/dislike button
+## User Stories and Tasks Completed In Sprint 2
+1. As a user I would like to view the news feed so that I can select articles I want to read.\
+**Completed Tasks:** 
+   - Create User Interface for NewsFeed Page
+   - Fetch an article from the vuvuzela website 
+   - Create article class 
+   - Handle Back end for Newsfeed
+   - Send Article to Firebase Database
+   - Retrieve Article From Firebase Database
+
+
+2. As a user I would like to add a comment so that I can share my views with other users.\
+**Completed Tasks:** 
+   - Create the UI for the comment section 
+   - Link the comment to the article 
+   - Display the Comment under the comment section
+   - Add the article to the database 
+   - Get comments from the database
+
+3. As a user, I want to be able to rate articles by liking and disliking them in order to give feedback on the article.\
+**Completed Tasks:** 
+   - Create like and dislike buttons
+   - Update the database after the like or dislike button has been clicked
+   - Get article ratings from the database
+   - Customize the like and dislike buttons
+
+## User Stories and Tasks Completed In Sprint 3
+1. As a user, I want to comment on other users comments so that I may share my views on what was said in that particular comment.\
+**Completed Tasks:** 
+   - Create updated User Interface for displaying multiple comments
+   - Send comments to database with related comments ID
+   - Retrieve comments from database with related comments ID
+
+2. As a user, I want to like or dislike a comment so that I can show if I agree or disagree with that particular comment.\
+**Completed Tasks:** 
+   - Create a default listview layout for comments
+   - Add like and dislike buttons to comment layout.
+   - Implement logic behind like and dislike buttons
+   - Store comments with number of likes in database
+   - Retrieve comments and likes from database
+
+
