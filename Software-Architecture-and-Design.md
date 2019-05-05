@@ -13,5 +13,5 @@ The Model-View-Controller architectural style exists within the app which is ava
 ### Component View Of MVC Architectural Style
 The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App
 
-![MVC](https://user-images.githubusercontent.com/47749200/55716153-8fbf0c00-59f6-11e9-8120-a621b2437038.png)
+![Component Diagram](https://user-images.githubusercontent.com/47749200/57198482-8aac9880-6f73-11e9-9799-f09dbeb8cd90.png)
 
