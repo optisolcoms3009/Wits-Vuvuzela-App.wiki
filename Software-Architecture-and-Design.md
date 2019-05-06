@@ -15,3 +15,7 @@ The following diagram provides a representation of the component view of the MVC
 
 ![Component Diagram](https://user-images.githubusercontent.com/47749200/57198482-8aac9880-6f73-11e9-9799-f09dbeb8cd90.png)
 
+### Wits Vuvuzela Application Use Case Diagram
+The following diagram provides a representation of the functionality the Wits Vuvuzela App may offer users. It provides a brief overview of how an actor, in this case a reader, may interact with the system.
+
+![Wits Vuvuzela Use Case Diagram](https://user-images.githubusercontent.com/47749200/57198662-99944a80-6f75-11e9-8cbb-9be95b09198d.png)
