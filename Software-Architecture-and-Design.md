@@ -29,3 +29,11 @@ The following diagram provides a depiction of the hardware devices active in the
 The following diagram provides a high level overview of the flow on control between actors (in this case an reader, the wits vuvuzela application itself and the Firebase database) as well as the flow of data between these actors. This diagram follows the typical processes involved with the usage of the Wits Vuvuzela Application.
 
 ![Wits Vuvuzela Activity Diagram](https://user-images.githubusercontent.com/47749200/58644262-33df7800-8301-11e9-99e5-c41bfe97df2d.png)
+
+### Wits Vuvuzela Application Class Diagram
+The following diagram provides a depiction of the various entities which have been identified within the Wits Vuvuzela Application domain as well as the relationships between these entities. 
+
+![Wits Vuvuzela Class Diagram](https://user-images.githubusercontent.com/47749200/58653957-28974700-8317-11e9-85c4-3e7a3df6105d.png)
+
+
+
