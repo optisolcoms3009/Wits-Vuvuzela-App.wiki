@@ -23,7 +23,7 @@ The following diagram provides a representation of the functionality the Wits Vu
 ### Wits Vuvuzela Application Deployment Diagram
 The following diagram provides a depiction of the hardware devices active in the implementation of the Wits Vuvuzela App as well as the components which are present on each of these devices.
 
-![Wits Vuvuzela Deployment Diagram](https://user-images.githubusercontent.com/47749200/57221684-677bfa80-7000-11e9-9b65-baee1e95f6e9.png)
+![Wits Vuvuzela Deployment Diagram](https://user-images.githubusercontent.com/47749200/58655064-980e3600-8319-11e9-9fd1-07c71b785d34.png)
 
 ### PROCESS VIEW: Wits Vuvuzela Application Activity Diagram
 The following diagram provides a high level overview of the flow on control between actors (in this case an reader, the wits vuvuzela application itself and the Firebase database) as well as the flow of data between these actors. This diagram follows the typical processes involved with the usage of the Wits Vuvuzela Application.
