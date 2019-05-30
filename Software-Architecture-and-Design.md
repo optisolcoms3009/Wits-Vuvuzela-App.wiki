@@ -13,7 +13,7 @@ The Model-View-Controller architectural style exists within the app which is ava
 ### Component View Of MVC Architectural Style
 The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App. It provides a depiction of the components which work together to realise the functionalities offered by the Wits Vuvuzela Application as well as the interfaces which offer interaction pathways between said components.
 
-![Component Diagram](https://user-images.githubusercontent.com/47749200/57198482-8aac9880-6f73-11e9-9799-f09dbeb8cd90.png)
+![Wits Vuvuzela Component Diagram](https://user-images.githubusercontent.com/47749200/58654671-bf183800-8318-11e9-935b-5147a062f960.png)
 
 ### Wits Vuvuzela Application Use Case Diagram
 The following diagram provides a representation of the functionality the Wits Vuvuzela App may offer users. It provides a brief overview of how an actor, in this case a reader, may interact with the system as well as showcasing how functionalities are related t each other. Use Cases are further subdivided by Sprint in order to show which use cases were completed in which sprint cycle.
@@ -25,7 +25,7 @@ The following diagram provides a depiction of the hardware devices active in the
 
 ![Wits Vuvuzela Deployment Diagram](https://user-images.githubusercontent.com/47749200/57221684-677bfa80-7000-11e9-9b65-baee1e95f6e9.png)
 
-### Wits Vuvuzela Application Activity Diagram
+### PROCESS VIEW: Wits Vuvuzela Application Activity Diagram
 The following diagram provides a high level overview of the flow on control between actors (in this case an reader, the wits vuvuzela application itself and the Firebase database) as well as the flow of data between these actors. This diagram follows the typical processes involved with the usage of the Wits Vuvuzela Application.
 
 ![Wits Vuvuzela Activity Diagram](https://user-images.githubusercontent.com/47749200/58644262-33df7800-8301-11e9-99e5-c41bfe97df2d.png)
