@@ -11,16 +11,21 @@ The Model-View-Controller architectural style exists within the app which is ava
 ![Wits Vuvuzela Architecture](https://user-images.githubusercontent.com/47749200/55683937-d43e9f00-5945-11e9-9058-f99d4d686e66.png)
 
 ### Component View Of MVC Architectural Style
-The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App
+The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App. It provides a depiction of the components which work together to realise the functionalities offered by the Wits Vuvuzela Application as well as the interfaces which offer interaction pathways between said components.
 
 ![Component Diagram](https://user-images.githubusercontent.com/47749200/57198482-8aac9880-6f73-11e9-9799-f09dbeb8cd90.png)
 
 ### Wits Vuvuzela Application Use Case Diagram
-The following diagram provides a representation of the functionality the Wits Vuvuzela App may offer users. It provides a brief overview of how an actor, in this case a reader, may interact with the system.
+The following diagram provides a representation of the functionality the Wits Vuvuzela App may offer users. It provides a brief overview of how an actor, in this case a reader, may interact with the system as well as showcasing how functionalities are related t each other. Use Cases are further subdivided by Sprint in order to show which use cases were completed in which sprint cycle.
 
-![Wits Vuvuzela Use Case Diagram](https://user-images.githubusercontent.com/47749200/57198662-99944a80-6f75-11e9-8cbb-9be95b09198d.png)
+![Wits Vuvuzela Use Case Diagram](https://user-images.githubusercontent.com/47749200/58643824-591fb680-8300-11e9-9b03-b02ce84167da.png)
 
 ### Wits Vuvuzela Application Deployment Diagram
 The following diagram provides a depiction of the hardware devices active in the implementation of the Wits Vuvuzela App as well as the components which are present on each of these devices.
 
 ![Wits Vuvuzela Deployment Diagram](https://user-images.githubusercontent.com/47749200/57221684-677bfa80-7000-11e9-9b65-baee1e95f6e9.png)
+
+### Wits Vuvuzela Application Activity Diagram
+The following diagram provides a high level overview of the flow on control between actors (in this case an reader, the wits vuvuzela application itself and the Firebase database) as well as the flow of data between these actors. This diagram follows the typical processes involved with the usage of the Wits Vuvuzela Application.
+
+![Wits Vuvuzela Activity Diagram](https://user-images.githubusercontent.com/47749200/58644262-33df7800-8301-11e9-99e5-c41bfe97df2d.png)
