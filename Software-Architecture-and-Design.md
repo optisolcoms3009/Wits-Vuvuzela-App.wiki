@@ -10,7 +10,7 @@ The Model-View-Controller architectural style exists within the app which is ava
 
 ![Wits Vuvuzela Architecture](https://user-images.githubusercontent.com/47749200/55683937-d43e9f00-5945-11e9-9058-f99d4d686e66.png)
 
-### Component View Of MVC Architectural Style
+### COMPONENT VIEW: Wits Vuvuzela Component Diagram
 The following diagram provides a representation of the component view of the MVC pattern which is present on the Wits Vuvuzela App. It provides a depiction of the components which work together to realise the functionalities offered by the Wits Vuvuzela Application as well as the interfaces which offer interaction pathways between said components.
 
 ![Wits Vuvuzela Component Diagram](https://user-images.githubusercontent.com/47749200/58654671-bf183800-8318-11e9-935b-5147a062f960.png)
@@ -20,7 +20,7 @@ The following diagram provides a representation of the functionality the Wits Vu
 
 ![Wits Vuvuzela Use Case Diagram](https://user-images.githubusercontent.com/47749200/58643824-591fb680-8300-11e9-9b03-b02ce84167da.png)
 
-### Wits Vuvuzela Application Deployment Diagram
+### PHYSICAL VIEW: Wits Vuvuzela Application Deployment Diagram
 The following diagram provides a depiction of the hardware devices active in the implementation of the Wits Vuvuzela App as well as the components which are present on each of these devices.
 
 ![Wits Vuvuzela Deployment Diagram](https://user-images.githubusercontent.com/47749200/58655064-980e3600-8319-11e9-9fd1-07c71b785d34.png)
@@ -30,7 +30,7 @@ The following diagram provides a high level overview of the flow on control betw
 
 ![Wits Vuvuzela Activity Diagram](https://user-images.githubusercontent.com/47749200/58644262-33df7800-8301-11e9-99e5-c41bfe97df2d.png)
 
-### Wits Vuvuzela Application Class Diagram
+### CLASS VIEW: Wits Vuvuzela Application Class Diagram
 The following diagram provides a depiction of the various entities which have been identified within the Wits Vuvuzela Application domain as well as the relationships between these entities. 
 
 ![Wits Vuvuzela Class Diagram](https://user-images.githubusercontent.com/47749200/58653957-28974700-8317-11e9-85c4-3e7a3df6105d.png)
